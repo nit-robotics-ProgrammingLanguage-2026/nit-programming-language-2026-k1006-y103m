@@ -32,7 +32,7 @@ int main(void)
         if (arr[i] > max) max = arr[i];
         sum += arr[i];
     }
- 
+
     printf("min=%d max=%d avg=%.2f\n", min, max, (double)sum / n);
  
     free(arr);
